@@ -1,15 +1,14 @@
 # Willian Rosa
 
-Data Engineer building pipelines and optimizing databases in telecom/ISP.
+Analista de Banco de Dados em transição para Engenharia de Dados. Trabalho com ETL, migração e confiabilidade de dados em produção para provedores de internet/telecom.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/willianrosadt)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:willianrosa993@gmail.com)
 
----
-
-- Building ETL pipelines and orchestrating workflows with **Apache Airflow** in production
-- Optimizing and migrating large-scale **PostgreSQL** databases
-- Expanding into cloud with **GCP** and **BigQuery**
+- Pipelines ETL e orquestração com **Apache Airflow** em produção
+- **SQL/PostgreSQL** em profundidade: correções em massa com backup, validação e rollback
+- Automações em **Python**, ambiente com **Docker** e **Linux**
+- Expandindo para cloud com **GCP**, **BigQuery** e **dbt**
 
 ## Tech Stack
 
@@ -25,13 +24,10 @@ Data Engineer building pipelines and optimizing databases in telecom/ISP.
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 
-## Featured Project
+## Projetos em destaque
 
-### [Stock Market ETL & Analytics Pipeline](https://github.com/willrosa93/stock-market-etl)
-
-End-to-end pipeline: extracts stock data via Yahoo Finance, loads into a **PostgreSQL star schema**, calculates technical indicators (SMA, EMA, volatility), generates alerts, and sends daily email reports with charts.
-
-`Apache Airflow` `Python` `PostgreSQL` `Docker` `pandas` `matplotlib`
+- [stock-market-etl](https://github.com/willrosa93/stock-market-etl) — pipeline ETL de mercado financeiro com Airflow, PostgreSQL em star schema e relatórios automáticos
+- [data-platform](https://github.com/willrosa93/data-platform) — plataforma de dados com Airflow, dbt, BigQuery e Metabase
 
 ---
 
