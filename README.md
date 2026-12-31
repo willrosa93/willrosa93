@@ -1,6 +1,6 @@
-# Willian Rosa
+# Willian Silva Perceval da Rosa
 
-Analista de Banco de Dados em transição para Engenharia de Dados. Trabalho com ETL, migração e confiabilidade de dados em produção para provedores de internet/telecom.
+Engenharia de dados na prática: pipelines, migração e confiabilidade de dados em produção para provedores de internet/telecom. Consolidando com GCP, BigQuery e dbt.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/willianrosadt)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:willianrosa993@gmail.com)
